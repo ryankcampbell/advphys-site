@@ -1,7 +1,7 @@
 {
  "course": "Advanced Physics",
  "meets": "Mon/Wed/Fri · Block 3",
- "published": "2026-12-05T15:05:14+00:00",
+ "published": "2026-12-05T15:09:48+00:00",
  "units": [
   {
    "n": 1,
@@ -576,6 +576,13 @@
      "part": 1,
      "items": [
       {
+       "kind": "quarto",
+       "label": "Lesson L2.2a",
+       "file": "q/2-2-quarto-l2-2a.html",
+       "hash": "909b35f23ce02d5a0bb45ec75110812cf3317f178def3638825e51fd1c28f9b6",
+       "bytes": 3730856
+      },
+      {
        "kind": "notes",
        "label": "Class notes",
        "file": "p/2-2-notes-l2-2.pdf",
@@ -597,8 +604,16 @@
        "kind": "hw",
        "label": "Homework",
        "file": "p/2-2-hw-hw2-2.pdf",
-       "hash": "2e7d760311c4abcaca4f270b23f84dd8fd9c8887242a38f01fed2e923f58e799",
-       "bytes": 217798
+       "hash": "37e618f5e4c52506c8ee6036ec4ee29135523901ec9e9bde100dd1a2c779eb4e",
+       "bytes": 168315
+      },
+      {
+       "kind": "ticket",
+       "label": "Entry ticket, day 2",
+       "file": "p/2-2-ticket-day-2-warmup2-2.pdf",
+       "hash": "a140ae1fa158517868e621c7c84a6825246bf50c9e8318ba0db2972f5a66f675",
+       "bytes": 138823,
+       "day": 2
       }
      ]
     },
@@ -1884,6 +1899,38 @@
     }
    ],
    "title": "2.1 Superposition"
+  },
+  {
+   "code": "2.2",
+   "file": "q/2-2-quarto-l2-2a.html",
+   "hash": "909b35f23ce02d5a0bb45ec75110812cf3317f178def3638825e51fd1c28f9b6",
+   "sections": [
+    {
+     "id": "reflections-one-more-time",
+     "text": "Reflections, one more time"
+    },
+    {
+     "id": "two-waves-make-a-standing-wave",
+     "text": "Two waves make a standing wave"
+    },
+    {
+     "id": "which-wavelengths-fit",
+     "text": "Which wavelengths fit?"
+    },
+    {
+     "id": "a-standing-wave-over-one-period",
+     "text": "A standing wave over one period"
+    },
+    {
+     "id": "which-frequencies-the-wave-driver",
+     "text": "Which frequencies? The wave driver"
+    },
+    {
+     "id": "lasers-are-standing-waves-of-light",
+     "text": "Lasers are standing waves of light"
+    }
+   ],
+   "title": "2.2 Standing Waves"
   },
   {
    "code": "3.4",
