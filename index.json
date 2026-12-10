@@ -1,7 +1,7 @@
 {
  "course": "Advanced Physics",
  "meets": "Mon/Wed/Fri · Block 3",
- "published": "2026-12-05T15:09:48+00:00",
+ "published": "2026-12-10T19:30:24+00:00",
  "units": [
   {
    "n": 1,
@@ -644,6 +644,20 @@
      "part": 1,
      "items": [
       {
+       "kind": "quarto",
+       "label": "Lesson L2.3a",
+       "file": "q/2-3-quarto-l2-3a.html",
+       "hash": "1cce306fd10e0fc3e0efda817d5cadc17ea2251d56620be0c13afaf42ce0ecde",
+       "bytes": 3798624
+      },
+      {
+       "kind": "quarto",
+       "label": "Lesson L2.3b",
+       "file": "q/2-3-quarto-l2-3b.html",
+       "hash": "a7eb1cf51c672ccad022c49ac6809b09607a71600e0a7f0fc225b7a1d9b3b1cf",
+       "bytes": 3770122
+      },
+      {
        "kind": "notes",
        "label": "Class notes",
        "file": "p/2-3-notes-l2-3.pdf",
@@ -669,8 +683,30 @@
        "kind": "hw",
        "label": "Homework",
        "file": "p/2-3-hw-hw2-3.pdf",
-       "hash": "ba10417f5905726fa5ac48f97e6a50f006c6347cc2f18247ffdb4ffa30e28c52",
-       "bytes": 73036
+       "hash": "18251e2cea98e57d711878a815fc1890ff8184c7bb141ef1149ff3aa6a9716aa",
+       "bytes": 156610
+      },
+      {
+       "kind": "ticket",
+       "label": "Entry ticket, day 2",
+       "file": "p/2-3-ticket-day-2-warmup2-3.pdf",
+       "hash": "8417f5758213b33987ccc6698653a5c2790ae7397e096b3942c7058b960ddd42",
+       "bytes": 139231,
+       "day": 2
+      },
+      {
+       "kind": "worksheet",
+       "label": "Worksheet",
+       "file": "p/2-3-worksheet-hw2-3a-phasors.pdf",
+       "hash": "e111ee31f242201258074c19814601a068dbd5d8147882a934be017c1b80aaf1",
+       "bytes": 120919
+      },
+      {
+       "kind": "worksheet",
+       "label": "Worksheet",
+       "file": "p/2-3-worksheet-one-pager-l2-3a.pdf",
+       "hash": "370bce743f2f9cf5c9896694bf7f7ee1cfbc80dbc73d9cba1f21e78aef7e46ee",
+       "bytes": 348745
       }
      ]
     },
@@ -1931,6 +1967,66 @@
     }
    ],
    "title": "2.2 Standing Waves"
+  },
+  {
+   "code": "2.3",
+   "file": "q/2-3-quarto-l2-3a.html",
+   "hash": "1cce306fd10e0fc3e0efda817d5cadc17ea2251d56620be0c13afaf42ce0ecde",
+   "sections": [
+    {
+     "id": "the-phasor-and-the-phase-clock",
+     "text": "The phasor and the phase clock"
+    },
+    {
+     "id": "eulers-formula",
+     "text": "Euler’s formula"
+    },
+    {
+     "id": "superposition",
+     "text": "Superposition"
+    },
+    {
+     "id": "superposition-with-equal-amplitudes",
+     "text": "Superposition with equal amplitudes"
+    },
+    {
+     "id": "superposition-of-n-equal-waves",
+     "text": "Superposition of N equal waves"
+    }
+   ],
+   "title": "2.3 1D Interference"
+  },
+  {
+   "code": "2.3",
+   "file": "q/2-3-quarto-l2-3b.html",
+   "hash": "a7eb1cf51c672ccad022c49ac6809b09607a71600e0a7f0fc225b7a1d9b3b1cf",
+   "sections": [
+    {
+     "id": "from-wednesday-adding-two-phasors",
+     "text": "From Wednesday: adding two phasors"
+    },
+    {
+     "id": "two-speakers-add-or-cancel",
+     "text": "Two speakers: add or cancel"
+    },
+    {
+     "id": "where-deltaphi-comes-from",
+     "text": "Where \\Delta\\phi comes from"
+    },
+    {
+     "id": "max-and-min-from-the-formula",
+     "text": "Max and min, from the formula"
+    },
+    {
+     "id": "worked-examples",
+     "text": "Worked examples"
+    },
+    {
+     "id": "noise-cancelling-headphones",
+     "text": "Noise-cancelling headphones"
+    }
+   ],
+   "title": "2.3 1D Interference"
   },
   {
    "code": "3.4",
