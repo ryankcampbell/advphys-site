@@ -1,7 +1,7 @@
 {
  "course": "Advanced Physics",
  "meets": "Mon/Wed/Fri · Block 3",
- "published": "2026-12-10T19:30:24+00:00",
+ "published": "2026-12-17T23:45:44+00:00",
  "units": [
   {
    "n": 1,
@@ -720,6 +720,13 @@
      "part": 1,
      "items": [
       {
+       "kind": "quarto",
+       "label": "Lesson L2.4a",
+       "file": "q/2-4-quarto-l2-4a.html",
+       "hash": "75ea75a8d34e7f2fc43bef3a4f5a69ed89b847e68bd8af22bfe9d1b6ac52e04f",
+       "bytes": 3770735
+      },
+      {
        "kind": "notes",
        "label": "Class notes",
        "file": "p/2-4-notes-l2-4.pdf",
@@ -741,8 +748,16 @@
        "kind": "hw",
        "label": "Homework",
        "file": "p/2-4-hw-hw2-4.pdf",
-       "hash": "7fa4ea6ba9ccb050b5d4b2ae52d850cdd25d1a5ba60766fd8ec514ec85dcb7e3",
-       "bytes": 94437
+       "hash": "67eb0f06eb329835d0d485cfee90c3f92c4b51fc7004f998513253bdae68d4de",
+       "bytes": 201885
+      },
+      {
+       "kind": "ticket",
+       "label": "Entry ticket, day 2",
+       "file": "p/2-4-ticket-day-2-warmup2-4.pdf",
+       "hash": "25d548b6fc3d9a0d0f74d26e89161edffe8bd1630ccdedc2528fcfb990b3cc59",
+       "bytes": 152708,
+       "day": 2
       }
      ]
     },
@@ -2027,6 +2042,34 @@
     }
    ],
    "title": "2.3 1D Interference"
+  },
+  {
+   "code": "2.4",
+   "file": "q/2-4-quarto-l2-4a.html",
+   "hash": "75ea75a8d34e7f2fc43bef3a4f5a69ed89b847e68bd8af22bfe9d1b6ac52e04f",
+   "sections": [
+    {
+     "id": "two-reflections-one-film",
+     "text": "Two reflections, one film"
+    },
+    {
+     "id": "the-180-flip-a-fixed-end-for-light",
+     "text": "The 180° flip: a fixed end for light"
+    },
+    {
+     "id": "bright-or-dark",
+     "text": "Bright or dark?"
+    },
+    {
+     "id": "why-films-are-coloured",
+     "text": "Why films are coloured"
+    },
+    {
+     "id": "the-michelson-interferometer",
+     "text": "The Michelson interferometer"
+    }
+   ],
+   "title": "2.4 Thin Film"
   },
   {
    "code": "3.4",
